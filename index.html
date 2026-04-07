@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Netflix Clone</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <nav class="navbar">
+    <h1 class="logo">NETFLIX</h1>
+
+    <div class="nav-right">
+      <select class="language">
+        <option>English</option>
+        <option>Hindi</option>
+      </select>
+
+      <button class="signin-btn">Sign In</button>
+    </div>
+  </nav>
+
+  <div class="hero-content">
+    <h1>Unlimited Movies TV,<br>Shows and More.</h1>
+
+    <p class="sub-text">Watch anywhere and cancel anytime.</p>
+
+    <p class="email-text">
+      Ready to watch? Enter your email to create or restart your membership.
+    </p>
+
+    <div class="email-box">
+      <input type="email" placeholder="Email Address">
+      <button>Get Started ></button>
+    </div>
+  </div>
+</header>
+<div id="app">
+    <input type="text" id="search" placeholder="Search">
+  </nav>
+
+  <div id="status"></div>
+  <section id="movies"></section>
+
+</div>
+<!-- Video Player -->
+<div id="player" class="player">
+  <div class="player-content">
+    <span id="close">X</span>
+    <video id="video" controls autoplay></video>
+  </div>
+</div>
+
+<script src="script.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
